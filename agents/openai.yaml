@@ -1,0 +1,4 @@
+interface:
+  display_name: "Email Priorities"
+  short_description: "Outlook desktop email priority dashboard"
+  default_prompt: "Use $email-priorities to refresh my Outlook priority dashboard."
